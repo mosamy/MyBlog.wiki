@@ -1,12 +1,15 @@
-The "Know it all"
+#The "Know it all"#
 
-The "Suicidal"
-
-
-The "Something to prove"
+#The "Suicidal"#
 
 
-The "Manager"
+#The "Something to prove"#
 
-The "failed developer"
 
+#The "Manager"#
+
+#The "failed developer"#
+
+#The "politician"#
+
+#The Nazi#
